@@ -1,0 +1,16 @@
+{
+  "type": "ruleSet",
+  "name": "CustomerDataCollection",
+  "returnType": "context",
+  "logic": "none",
+  "rules": [
+    { "ref": "IsCustomerActive" },
+    { "ref": "GetAccountBalance" },
+    { "ref": "CalculateMaturityDate" }
+  ],
+  "sharedFieldValues": {
+    "customerId": "C12345",
+    "accountOpeningDate": "2022-01-15",
+    "accountType": "TERM_DEPOSIT"
+  }
+}

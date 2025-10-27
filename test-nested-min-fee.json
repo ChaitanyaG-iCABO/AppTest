@@ -1,0 +1,24 @@
+{
+  "type": "nestedRuleSet",
+  "name": "LowestFeeSelection",
+  "returnType": "number",
+  "evaluationStrategy": "MIN",
+  "ruleSets": [
+    { 
+      "ref": "test-ruleset-min-fee",
+      "decision": 25.00
+    },
+    { 
+      "ref": "test-ruleset-priority-waiver",
+      "decision": 15.00
+    },
+    {
+      "ref": "test-ruleset-all", 
+      "decision": 10.00
+    }
+  ],
+  "sharedFieldValues": {
+    "transactionType": "WIRE",
+    "customerType": "GOLD"
+  }
+}

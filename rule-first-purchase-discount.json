@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "FirstPurchaseDiscount",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "isFirstPurchase == true"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "ruleType": "DATE_PERIOD",
+  "definition": {
+    "baseDate": "EffectiveDate",
+    "operations": [
+      {
+        "operation": "ADD",
+        "durationType": "YEARS",
+        "durationValue": 2
+      },
+      {
+        "operation": "ADD",
+        "durationType": "MONTHS",
+        "durationValue": 6
+      }
+    ]
+  },
+  "fieldValues": {
+    "EffectiveDate": "2025-01-01"
+  }
+}

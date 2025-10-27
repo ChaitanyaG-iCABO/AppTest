@@ -1,0 +1,30 @@
+{
+  "type": "ruleSet",
+  "name": "BestInterestRate",
+  "returnType": "number",
+  "evaluationStrategy": "max",
+  "rules": [
+    {
+      "ref": "SeniorCitizenRateRule",
+      "decision": 6.5
+    },
+    {
+      "ref": "LoyalCustomerRateRule",
+      "decision": 5.8
+    },
+    {
+      "ref": "HighBalanceRateRule",
+      "decision": 5.5
+    },
+    {
+      "ref": "StandardRateRule",
+      "decision": 4.0
+    }
+  ],
+  "sharedFieldValues": {
+    "isSenior": false,
+    "isLoyal": true,
+    "accountBalance": 75000,
+    "depositAmount": 50000
+  }
+}

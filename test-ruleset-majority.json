@@ -1,0 +1,40 @@
+{
+  "type": "ruleSet",
+  "name": "CommitteeMajorityDecision",
+  "returnType": "string",
+  "evaluationStrategy": "majority",
+  "rules": [
+    {
+      "ref": "Member1ApprovalRule",
+      "decision": "APPROVED_BY_MAJORITY",
+      "priority": 1
+    },
+    {
+      "ref": "Member2ApprovalRule",
+      "decision": "APPROVED_BY_MAJORITY",
+      "priority": 2
+    },
+    {
+      "ref": "Member3ApprovalRule",
+      "decision": "APPROVED_BY_MAJORITY",
+      "priority": 3
+    },
+    {
+      "ref": "Member4ApprovalRule",
+      "decision": "APPROVED_BY_MAJORITY",
+      "priority": 4
+    },
+    {
+      "ref": "Member5ApprovalRule",
+      "decision": "APPROVED_BY_MAJORITY",
+      "priority": 5
+    }
+  ],
+  "sharedFieldValues": {
+    "member1Vote": true,
+    "member2Vote": true,
+    "member3Vote": true,
+    "member4Vote": false,
+    "member5Vote": false
+  }
+}

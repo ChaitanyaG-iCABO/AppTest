@@ -1,0 +1,14 @@
+{
+  "type": "nestedRuleSet",
+  "name": "FlexibleLoanApproval",
+  "returnType": "boolean",
+  "logic": "OR",
+  "ruleSets": [
+    { "ref": "test-ruleset-majority" },
+    { "ref": "test-ruleset-all-match-discount" }
+  ],
+  "sharedFieldValues": {
+    "customerType": "GOLD",
+    "loanAmount": 100000
+  }
+}

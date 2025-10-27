@@ -1,0 +1,24 @@
+{
+  "type": "nestedRuleSet",
+  "name": "BestInterestRateSelection",
+  "returnType": "number",
+  "evaluationStrategy": "MAX",
+  "ruleSets": [
+    { 
+      "ref": "test-ruleset-max-interest",
+      "decision": 5.5
+    },
+    { 
+      "ref": "test-ruleset-priority-waiver",
+      "decision": 6.2
+    },
+    {
+      "ref": "test-ruleset-all-match-discount", 
+      "decision": 4.8
+    }
+  ],
+  "sharedFieldValues": {
+    "customerType": "PLATINUM",
+    "accountAge": 10
+  }
+}

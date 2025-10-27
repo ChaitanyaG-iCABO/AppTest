@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "SeniorCitizenRateRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "isSenior == true"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "PremiumMemberFeeRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "isPremium == true"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "DefaultWaiverRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "true"
+  }
+}

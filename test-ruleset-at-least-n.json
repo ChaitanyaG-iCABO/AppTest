@@ -1,0 +1,41 @@
+{
+  "type": "ruleSet",
+  "name": "LoanApprovalAtLeastThree",
+  "returnType": "string",
+  "evaluationStrategy": "at-least-n",
+  "minimumMatches": 3,
+  "rules": [
+    {
+      "ref": "AgeAbove21Rule",
+      "decision": "APPROVED",
+      "priority": 1
+    },
+    {
+      "ref": "MinimumIncomeRule",
+      "decision": "APPROVED",
+      "priority": 2
+    },
+    {
+      "ref": "GoodCreditScoreRule",
+      "decision": "APPROVED",
+      "priority": 3
+    },
+    {
+      "ref": "EmploymentStableRule",
+      "decision": "APPROVED",
+      "priority": 4
+    },
+    {
+      "ref": "NoDefaultHistoryRule",
+      "decision": "APPROVED",
+      "priority": 5
+    }
+  ],
+  "sharedFieldValues": {
+    "age": 28,
+    "income": 55000,
+    "creditScore": 720,
+    "employmentYears": 4,
+    "hasDefaultHistory": false
+  }
+}

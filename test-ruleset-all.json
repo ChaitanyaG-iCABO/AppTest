@@ -1,0 +1,28 @@
+{
+  "type": "ruleSet",
+  "name": "PremiumAccountAllConditions",
+  "returnType": "string",
+  "evaluationStrategy": "all",
+  "rules": [
+    {
+      "ref": "HighBalanceRateRule",
+      "decision": "PREMIUM_APPROVED",
+      "priority": 1
+    },
+    {
+      "ref": "LoyalCustomerRateRule",
+      "decision": "PREMIUM_APPROVED",
+      "priority": 2
+    },
+    {
+      "ref": "GoodCreditScoreRule",
+      "decision": "PREMIUM_APPROVED",
+      "priority": 3
+    }
+  ],
+  "sharedFieldValues": {
+    "accountBalance": 75000,
+    "isLoyal": true,
+    "creditScore": 750
+  }
+}

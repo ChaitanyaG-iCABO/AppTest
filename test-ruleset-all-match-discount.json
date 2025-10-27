@@ -1,0 +1,34 @@
+{
+  "type": "ruleSet",
+  "name": "BestDiscountDecision",
+  "returnType": "number",
+  "evaluationStrategy": "all-match",
+  "rules": [
+    {
+      "ref": "VIPCustomerDiscount",
+      "decision": 50,
+      "priority": 1
+    },
+    {
+      "ref": "SeasonalDiscount",
+      "decision": 30,
+      "priority": 2
+    },
+    {
+      "ref": "FirstPurchaseDiscount",
+      "decision": 20,
+      "priority": 3
+    },
+    {
+      "ref": "StandardDiscount",
+      "decision": 10,
+      "priority": 4
+    }
+  ],
+  "sharedFieldValues": {
+    "isVIP": false,
+    "isSeason": true,
+    "isFirstPurchase": true,
+    "purchaseAmount": 1000
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "HighBalanceRateRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "accountBalance >= 50000"
+  }
+}

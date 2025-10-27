@@ -1,0 +1,33 @@
+{
+  "type": "ruleSet",
+  "name": "WaiverDecision",
+  "returnType": "string",
+  "evaluationStrategy": "priority",
+  "rules": [
+    {
+      "ref": "PlatinumCustomerRule",
+      "decision": "FULL_WAIVER",
+      "priority": 1
+    },
+    {
+      "ref": "GoldCustomerRule",
+      "decision": "PARTIAL_WAIVER_50",
+      "priority": 2
+    },
+    {
+      "ref": "SilverCustomerRule",
+      "decision": "PARTIAL_WAIVER_25",
+      "priority": 3
+    },
+    {
+      "ref": "DefaultWaiverRule",
+      "decision": "NO_WAIVER",
+      "priority": 4
+    }
+  ],
+  "sharedFieldValues": {
+    "customerTier": "Gold",
+    "accountBalance": 75000,
+    "relationshipYears": 5
+  }
+}

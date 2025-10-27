@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "LongTermDepositRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "depositAmount >= 100000"
+  }
+}

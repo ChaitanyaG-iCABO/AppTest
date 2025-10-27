@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "GoldCustomerRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "customerTier == 'Gold' && accountBalance >= 50000"
+  }
+}

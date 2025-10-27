@@ -1,0 +1,27 @@
+{
+  "type": "nestedRuleSet",
+  "name": "PriorityBasedDiscount",
+  "returnType": "string",
+  "evaluationStrategy": "PRIORITY",
+  "ruleSets": [
+    { 
+      "ref": "test-ruleset-priority-waiver",
+      "decision": "VIP_WAIVER",
+      "priority": 1
+    },
+    { 
+      "ref": "test-ruleset-all-match-discount",
+      "decision": "GOLD_DISCOUNT",
+      "priority": 2
+    },
+    {
+      "ref": "test-ruleset-at-least-one", 
+      "decision": "STANDARD_DISCOUNT",
+      "priority": 3
+    }
+  ],
+  "sharedFieldValues": {
+    "accountType": "SAVINGS",
+    "monthlyBalance": 75000
+  }
+}

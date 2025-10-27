@@ -1,0 +1,10 @@
+{
+  "type": "decisionTree",
+  "treeName": "GL_ACCOUNT_MAPPING",
+  "matchingStrategy": "BEST_MATCH",
+  "inputValues": {
+    "financialOperationType": "DEPOSIT",
+    "currency": "EUR",
+    "accountType": "BUSINESS"
+  }
+}

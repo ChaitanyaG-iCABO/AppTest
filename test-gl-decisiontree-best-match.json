@@ -1,0 +1,12 @@
+{
+  "type": "decisionTree",
+  "treeName": "GL_ACCOUNT_MAPPING",
+  "matchingStrategy": "BEST_MATCH",
+  "inputValues": {
+    "productCode": "4000",
+    "productType": "Savings",
+    "financialOperationType": "Transfer",
+    "currency": "USD",
+    "balanceType": "LedgerBalance"
+  }
+}

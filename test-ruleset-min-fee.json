@@ -1,0 +1,25 @@
+{
+  "type": "ruleSet",
+  "name": "LowestProcessingFee",
+  "returnType": "number",
+  "evaluationStrategy": "min",
+  "rules": [
+    {
+      "ref": "PremiumMemberFeeRule",
+      "decision": 10
+    },
+    {
+      "ref": "LoyalCustomerFeeRule",
+      "decision": 25
+    },
+    {
+      "ref": "StandardFeeRule",
+      "decision": 50
+    }
+  ],
+  "sharedFieldValues": {
+    "isPremium": false,
+    "isLoyal": true,
+    "transactionAmount": 5000
+  }
+}

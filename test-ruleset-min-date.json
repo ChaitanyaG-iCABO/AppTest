@@ -1,0 +1,25 @@
+{
+  "type": "ruleSet",
+  "name": "EarliestMaturityDate",
+  "returnType": "date",
+  "evaluationStrategy": "min",
+  "rules": [
+    {
+      "ref": "ShortTermDepositRule",
+      "decision": "2025-12-31"
+    },
+    {
+      "ref": "MediumTermDepositRule",
+      "decision": "2026-06-30"
+    },
+    {
+      "ref": "LongTermDepositRule",
+      "decision": "2027-12-31"
+    }
+  ],
+  "sharedFieldValues": {
+    "depositAmount": 100000,
+    "preferredTerm": "flexible",
+    "currentDate": "2025-10-25"
+  }
+}

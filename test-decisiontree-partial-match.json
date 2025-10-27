@@ -1,0 +1,9 @@
+{
+  "type": "decisionTree",
+  "treeName": "GL_ACCOUNT_MAPPING",
+  "matchingStrategy": "BEST_MATCH",
+  "inputValues": {
+    "financialOperationType": "WITHDRAWAL",
+    "currency": "GBP"
+  }
+}

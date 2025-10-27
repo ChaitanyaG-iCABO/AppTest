@@ -1,0 +1,18 @@
+{
+  "type": "nestedRuleSet",
+  "name": "ComprehensiveApproval",
+  "returnType": "boolean",
+  "evaluationStrategy": "AT-LEAST-N",
+  "minimumMatches": 2,
+  "ruleSets": [
+    { "ref": "test-ruleset-homogeneous" },
+    { "ref": "test-ruleset-majority" },
+    { "ref": "test-ruleset-at-least-one" },
+    { "ref": "test-ruleset-all-match-discount" }
+  ],
+  "sharedFieldValues": {
+    "creditScore": 720,
+    "income": 85000,
+    "debtRatio": 0.25
+  }
+}

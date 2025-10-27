@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "ShortTermDepositRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "depositAmount >= 10000"
+  }
+}

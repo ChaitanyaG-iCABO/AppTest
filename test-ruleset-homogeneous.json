@@ -1,0 +1,17 @@
+{
+  "type": "ruleSet",
+  "name": "LoanEligibilityCheck",
+  "returnType": "boolean",
+  "logic": "AND",
+  "rules": [
+    { "ref": "CheckAge" },
+    { "ref": "CheckCreditScore" },
+    { "ref": "CheckIncome" }
+  ],
+  "sharedFieldValues": {
+    "age": 30,
+    "creditScore": 720,
+    "income": 80000,
+    "employmentStatus": "FULL_TIME"
+  }
+}

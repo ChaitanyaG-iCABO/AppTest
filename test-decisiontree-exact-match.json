@@ -1,0 +1,10 @@
+{
+  "type": "decisionTree",
+  "treeName": "GL_ACCOUNT_MAPPING",
+  "matchingStrategy": "EXACT_MATCH",
+  "inputValues": {
+    "financialOperationType": "DEPOSIT",
+    "currency": "USD",
+    "accountType": "SAVINGS"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "LoyalCustomerFeeRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "isLoyal == true"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "rule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "logic": "AND",
+    "conditions": [
+      {
+        "field": "age",
+        "operator": ">=",
+        "value": 18,
+        "valueType": "number"
+      },
+      {
+        "field": "balance",
+        "operator": ">",
+        "value": 1000,
+        "valueType": "number"
+      }
+    ]
+  },
+  "fieldValues": {
+    "age": 25,
+    "balance": 5000
+  }
+}

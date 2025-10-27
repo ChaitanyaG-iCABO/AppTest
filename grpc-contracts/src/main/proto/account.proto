@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package com.icabo.account;
+
+option java_package = "com.icabo.account";
+option java_multiple_files = true;
+
+service AccountService {
+  rpc ValidateAccount (ValidateAccountRequest) returns (ValidateAccountResponse);
+}
+
+message ValidateAccountRequest {
+  string accountId = 1;
+}
+
+message ValidateAccountResponse {
+  bool valid = 1;
+}

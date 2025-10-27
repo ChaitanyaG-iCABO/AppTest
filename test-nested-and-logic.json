@@ -1,0 +1,14 @@
+{
+  "type": "nestedRuleSet",
+  "name": "PremiumAccountApproval",
+  "returnType": "boolean",
+  "logic": "AND",
+  "ruleSets": [
+    { "ref": "test-ruleset-homogeneous" },
+    { "ref": "test-ruleset-at-least-one" }
+  ],
+  "sharedFieldValues": {
+    "customerAge": 45,
+    "accountBalance": 50000
+  }
+}

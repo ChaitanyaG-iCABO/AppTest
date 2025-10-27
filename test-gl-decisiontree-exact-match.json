@@ -1,0 +1,12 @@
+{
+  "type": "decisionTree",
+  "treeName": "GL_ACCOUNT_MAPPING",
+  "matchingStrategy": "EXACT_MATCH",
+  "inputValues": {
+    "productCode": "3500",
+    "productType": "TermDeposit",
+    "financialOperationType": "Clearing",
+    "currency": "USD",
+    "balanceType": "PrincipalBalance"
+  }
+}

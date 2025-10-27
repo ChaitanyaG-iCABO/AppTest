@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "MediumTermDepositRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "depositAmount >= 50000"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "StandardDiscount",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "true"
+  }
+}

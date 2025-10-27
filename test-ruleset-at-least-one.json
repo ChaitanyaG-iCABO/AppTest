@@ -1,0 +1,28 @@
+{
+  "type": "ruleSet",
+  "name": "LoanApprovalAtLeastOne",
+  "returnType": "string",
+  "evaluationStrategy": "at-least-one",
+  "rules": [
+    {
+      "ref": "HighIncomeRule",
+      "decision": "APPROVED_HIGH_INCOME",
+      "priority": 1
+    },
+    {
+      "ref": "GoodCreditScoreRule",
+      "decision": "APPROVED_GOOD_CREDIT",
+      "priority": 2
+    },
+    {
+      "ref": "LargeCollateralRule",
+      "decision": "APPROVED_COLLATERAL",
+      "priority": 3
+    }
+  ],
+  "sharedFieldValues": {
+    "income": 40000,
+    "creditScore": 750,
+    "collateralValue": 150000
+  }
+}

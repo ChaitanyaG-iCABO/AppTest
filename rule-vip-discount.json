@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "VIPCustomerDiscount",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "isVIP == true"
+  }
+}

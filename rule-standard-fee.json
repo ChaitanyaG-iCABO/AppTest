@@ -1,0 +1,8 @@
+{
+  "type": "rule",
+  "name": "StandardFeeRule",
+  "ruleType": "BOOLEAN",
+  "definition": {
+    "condition": "true"
+  }
+}
